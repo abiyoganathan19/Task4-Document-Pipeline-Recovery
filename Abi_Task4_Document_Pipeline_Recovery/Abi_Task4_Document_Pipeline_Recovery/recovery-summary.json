@@ -1,0 +1,16 @@
+{
+  "source_file": "practice-data.csv",
+  "records": 24,
+  "fields": [
+    "component",
+    "environment",
+    "requests",
+    "storage_gb",
+    "unit_cost"
+  ],
+  "recovered_records": 24,
+  "source_and_output_identical": true,
+  "recovery_demo": "Simulated interruption after 12 records, then resumed from checkpoint",
+  "validation_tests": 3,
+  "validation_passed": 3
+}

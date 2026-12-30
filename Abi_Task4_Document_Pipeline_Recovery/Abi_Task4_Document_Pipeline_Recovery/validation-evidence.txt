@@ -1,0 +1,10 @@
+TASK 4 — DOCUMENT PIPELINE RECOVERY
+Source: supplied practice-data.csv
+Rows: 24 | Fields: 5
+Recovery: simulated interruption after checkpoint at 12 rows; rerun resumed and completed.
+Recovered rows: 24
+Source/output identical: True
+
+T01 Normal input (24 supplied records): PASS — Accepted 24 rows; required schema and numeric constraints valid.
+T02 Empty input: PASS — Input is empty; recovery cannot continue.
+T03 Constraint violation (requests = -1): PASS — requests must contain non-negative values.

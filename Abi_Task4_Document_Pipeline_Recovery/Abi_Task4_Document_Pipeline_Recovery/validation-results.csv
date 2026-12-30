@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (24 supplied records),Accept all 24 records; preserve the five columns and values.,Accepted 24 rows; required schema and numeric constraints valid.,PASS,recovered_output.csv; recovery_log.txt
+T02,Empty input,Reject empty input with a clear error.,Input is empty; recovery cannot continue.,PASS,Test-only empty DataFrame; source file unchanged
+T03,Constraint violation (requests = -1),Reject negative requests value.,requests must contain non-negative values.,PASS,Test-only in-memory copy; source file unchanged

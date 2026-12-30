@@ -1,0 +1,10 @@
+Recovery started. Source rows=24; resume row=0.
+Checkpoint saved: 6/24 rows recovered.
+Checkpoint saved: 12/24 rows recovered.
+SIMULATED INTERRUPTION after checkpoint. Safe to rerun.
+Recovery started. Source rows=24; resume row=12.
+Checkpoint saved: 18/24 rows recovered.
+Checkpoint saved: 24/24 rows recovered.
+Recovery completed successfully: 24 rows.
+Recovery started. Source rows=24; resume row=24.
+Recovery completed successfully: 24 rows.
